@@ -1,5 +1,3 @@
-![https://farm5.staticflickr.com/4703/25710976147_38dae86d53_n.jpg](Sidebar Image)
-
 
 # This is Sidebar number 1
 
