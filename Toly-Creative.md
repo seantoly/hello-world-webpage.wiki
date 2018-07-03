@@ -1,7 +1,7 @@
-[[src="https://farm5.staticflickr.com/4765/40581072781_105eeb9f07_n.jpg]]
-* This is h1 text size
-** This is h2 text size
-*** This is h3 text size
+![Seattle](src="https://farm5.staticflickr.com/4077/4928169003_a980dba03d_n.jpg)
+* Toly Creative
+** Website design and hosting
+*** This is a template home page 
 *This is my project website on GitHub.*
 #+BEGIN_QUOTE
 I am looking forward to learning more about using it.
