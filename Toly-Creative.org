@@ -1,10 +1,9 @@
 [[https://upload.wikimedia.org/wikipedia/commons/1/16/Seattle_4.jpg]]
 * Toly Creative
 ** Website design and hosting
-*** This is a template home page and is my project website on GitHub. Looking forward to hearing from you.
-Additional info can be found by clicking here > [[http://www.tolycreative.com][Toly Creative]]
+*** This is a template home page and is my project website on GitHub.
+Additional info can be found here at [[http://www.tolycreative.com][Toly Creative]]
 
-Hope you have a wonderful day!
 
 
 
