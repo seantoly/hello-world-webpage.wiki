@@ -1,5 +1,6 @@
-![Seattle](https://en.wikipedia.org/wiki/Las_Vegas#/media/File:Night_aerial_view,_Las_Vegas,_Nevada,_04649u.jpg)
+![Las Vegas](https://kelliellis.com/wp-content/uploads/2017/07/vegas.jpg)
 # Toly Creative
-## A website design and hosting service.
+## A website design and hosting service located in Henderson Nevada.
 ### Please go to [Toly Creative](http://www.tolycreative.com) for more information.
-### My latest project is a  [travel vlog](http://www.tolycreative.com).
+### My continuing project is a  [travel Blog](http://www.tolycreative.com/travel.html).
+### My latest project is a website for a metal fabricator welder artisan. [Scrap Happy](http://www.tolycreative.com/shmw.html).
